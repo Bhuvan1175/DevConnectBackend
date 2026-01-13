@@ -1,0 +1,6 @@
+@DevConnectBackend_HostAddress = http://localhost:5199
+
+GET {{DevConnectBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
